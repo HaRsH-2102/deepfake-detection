@@ -50,7 +50,7 @@ Dataset/
 FaceForensics++/
 FaceForensics++_C23/
 
-# Unpublished Research Paper & Review Documents
+# Unpublished Research Paper, Manuscript Build Scripts & Review Documents
 *.docx
 *.doc
 Article_Journal_DD*
@@ -58,6 +58,28 @@ review_response*
 apply_*.py
 create_review_response.py
 github_sync.py
+assemble_*.py
+build_*.py
+calibrate_*.py
+finalize_*.py
+find_*.py
+generate_*.py
+hit_*.py
+inspect_*.py
+list_*.py
+py_measure.py
+sample_paragraphs.py
+trim_*.py
+tune_*.py
+verify_*.py
+embed_all_formula_images.py
+extract_figures_persistent.py
+check_formula_images.py
+measure_*.ps1
+docs/clean_cropped_formulas/
+docs/cropped_formulas/
+docs/cropped_orig_media/
+docs/extracted_figures/
 
 # System / IDE
 .DS_Store
